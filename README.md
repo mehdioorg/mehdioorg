@@ -3,7 +3,7 @@
 <div align="center">
   <img src="banner.png" width="100%" alt="Mahdi Banner">
 </div>
-# MAHDI 👋
+👋
 
 ### Developer • Video Editor • Graphic Designer
 
