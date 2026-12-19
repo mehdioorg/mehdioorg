@@ -3,7 +3,7 @@
   <img src="banner.png" width="100%" alt="Mahdi Banner" />
 </div>
 
-<h1 align="center">👋 Hi, I'm Mahdi</h1>
+<h1 align="center">👋 Hi</h1>
 
 <h3 align="center">Developer • Video Editor • Graphic Designer</h3>
 
@@ -126,7 +126,29 @@ I'm Mahdi, a creative person interested in technology, programming, and visual a
 خلاقیت یعنی تبدیل ایده‌ها به واقعیت.
 
 ---
+---
 
+## 📬 Contact Me | راه‌های ارتباطی
+
+<p align="center">
+  <a href="https://instagram.com/Mahdi_oorg">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+
+  <a href="https://t.me/Mahdl_oorg">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+
+  <a href="https://github.com/mehdioorg">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  Feel free to connect with me!
+  <br>
+  خوشحال می‌شم باهام در ارتباط باشی.
+</p>
 <div align="center">
 
   **Thanks for visiting my GitHub profile!** 🚀
