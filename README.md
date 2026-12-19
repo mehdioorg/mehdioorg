@@ -85,6 +85,7 @@ I'm Mahdi, a creative person interested in technology, programming, and visual a
   🔗 <a href="https://github.com/mehdioorg/RayehNava">View Repository | مشاهده مخزن پروژه</a>
 </p>
 
+
 ---
 
 ## 📊 GitHub Stats | آمار گیت‌هاب من
@@ -99,7 +100,7 @@ I'm Mahdi, a creative person interested in technology, programming, and visual a
 
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mehdioorg&show_icons=true&theme=tokyonight&locale=fa&hide_border=true" />
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehdioorg&layout=compact&theme=tokyonight&locale=fa&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehdioorg&layout=compact&theme=tokyonight&langs_count=6&hide_border=true" />
 
   <br>
 
@@ -108,6 +109,7 @@ I'm Mahdi, a creative person interested in technology, programming, and visual a
 </div>
 
 ---
+
 
 ## 📬 Contact Me | راه‌های ارتباطی
 
