@@ -1,16 +1,48 @@
-## Hi there 👋
 
-<!--
-**mehdioorg/mehdioorg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# MAHDI 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Developer • Video Editor • Graphic Designer
+
+**Creative Mind | Tech Enthusiast**
+
+برنامه‌نویسی، ادیت و طراحی؛ ترکیبی از منطق و خلاقیت.
+
+[GitHub](https://github.com/mehdioorg)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm Mahdi, a creative person interested in technology, programming and visual arts.
+
+- 💻 Learning Python & Software Development
+- 🎬 Video Editing & Motion Design
+- 🎨 Graphic Design
+- 🚀 Building creative projects
+- 🌱 Always learning something new
+
+## 🛠️ Skills & Tools
+
+| Development | Creative |
+|---|---|
+| Python | Video Editing |
+| Git | Graphic Design |
+| GitHub | Motion Design |
+
+## 🎯 My Philosophy
+
+> Creativity is intelligence having fun.
+
+خلاقیت یعنی تبدیل ایده‌ها به واقعیت.
+
+---
+
+<div align="center">
+
+**Thanks for visiting my profile!**
+
+</div>
