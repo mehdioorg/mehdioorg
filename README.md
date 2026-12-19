@@ -38,11 +38,15 @@ I'm Mahdi, a creative person interested in technology, programming, and visual a
   <img src="https://skillicons.dev/icons?i=python,git,github,vscode,docker,figma,pr,ae&theme=dark" />
 </p>
 
+
 <p align="center">
-  **Development:** Python • Git • GitHub • VS Code • Docker
+  <strong>💻 Development:</strong>
+  Python • Git • GitHub • VS Code • Docker
   <br />
-  **Creative:** Video Editing • Graphic Design • Motion Design
+  <strong>🎨 Creative:</strong>
+  Video Editing • Graphic Design • Motion Design
 </p>
+
 
 ---
 
