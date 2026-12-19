@@ -2,7 +2,7 @@
   <img src="banner.png" width="100%" alt="Mahdi Banner" />
 </div>
 
-<h1 align="center">👋 Hi, I'm Mahdi</h1>
+<h1 align="center">👋</h1>
 
 <h3 align="center">Developer • Video Editor • Graphic Designer</h3>
 
@@ -20,11 +20,9 @@
 
 ---
 
-## 👨‍💻 About Me | درباره من
+## 👨‍💻 About Me
 
 I'm Mahdi, a creative person interested in technology, programming, and visual arts.
-
-من به دنیای تکنولوژی، برنامه‌نویسی و هنرهای بصری علاقه‌مندم و همیشه در تلاش هستم مهارت‌های جدید یاد بگیرم و ایده‌هایم را به پروژه‌های واقعی تبدیل کنم.
 
 - 💻 Learning Python & Software Development
 - 🎬 Video Editing & Motion Design
