@@ -76,6 +76,34 @@ src="https://streak-stats.demolab.com/?user=mehdioorg&theme=tokyonight&hide_bord
 </p>
 
 
+## 🚀 Featured Projects | پروژه‌های منتخب
+
+### 🎧 RayehNava | رایحه نوا
+
+A Telegram-based platform for managing and publishing audiobooks and podcasts.
+
+یک ربات تلگرام برای مدیریت و انتشار کتاب‌های صوتی و پادکست‌ها، با امکاناتی برای کاربران، مدیران و مالک ربات.
+
+**✨ Features | امکانات**
+- 📚 Audiobook library with book details and episodes
+- 🎙️ Podcast management and audio playback
+- ❤️ User profiles and favorites
+- 🎵 Audio episode selection and playback
+- 🛠️ Admin panel for managing books and podcasts
+- 👑 Owner panel for user, admin, and bot management
+- 💾 SQLite database and backup infrastructure
+- 🔐 Access control and user management
+
+**🧰 Tech Stack | تکنولوژی‌ها**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Telegraf](https://img.shields.io/badge/Telegraf-26A5E4?style=flat-square&logo=telegram&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+**📌 Status:** In Development | در حال توسعه
+
+
 ## 🛠️ Skills & Tools
 
 | Development | Creative |
