@@ -22,11 +22,10 @@
 > Creativity is intelligence having fun.
 
 ---
-## 👨‍💻 About Me | درباره من
+## 👨‍💻 About Me
 
 I'm Mahdi, a creative person interested in technology, programming, and visual arts.
 
-من به دنیای تکنولوژی، برنامه‌نویسی و هنرهای بصری علاقه‌مندم و همیشه در حال یادگیری و ساختن ایده‌های جدید هستم.
 
 - 💻 Learning Python & Software Development
 - 🎬 Video Editing & Motion Design
