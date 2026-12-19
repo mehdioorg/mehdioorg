@@ -51,7 +51,7 @@ I'm Mahdi, a creative person interested in technology, programming, and visual a
 
 ---
 
-## 🚀 Featured Projects | پروژه‌های منتخب
+## 🚀 Featured Projects
 
 ### 🎧 RayehNava | رایحه نوا
 
