@@ -118,6 +118,33 @@ I'm Mahdi, a creative person interested in technology, programming, and visual a
 
 خلاقیت یعنی تبدیل ایده‌ها به واقعیت.
 
+
+## 🚀 Featured Project | پروژه شاخص
+
+### 🎧 RayehNava | رایحه نوا
+
+A Telegram platform for managing and publishing audiobooks and podcasts.
+
+یک پلتفرم تلگرامی برای مدیریت و انتشار کتاب‌های صوتی و پادکست‌ها.
+
+**Tech Stack:**
+- Node.js
+- JavaScript
+- Telegraf
+- SQLite
+- better-sqlite3
+
+**Features:**
+- 📚 Audiobook library management
+- 🎙️ Podcast management and publishing
+- ❤️ User profiles and favorites
+- 🛠️ Admin and Owner management panels
+- 💾 Database backup system
+
+🔗 [View Repository](https://github.com/mehdioorg/RayehNava)
+
+**Status:** In Development
+
 ---
 
 <div align="center">
