@@ -1,40 +1,30 @@
-
-<div align="center">
-<div align="center">
-  <img src="banner.png" width="100%" alt="Mahdi Banner">
+ <div align="center">
+  <img src="banner.png" width="100%" alt="Mahdi Banner" />
 </div>
-👋
 
-### Developer • Video Editor • Graphic Designer
+<h1 align="center">👋 Hi, I'm Mahdi</h1>
 
-**Creative Mind | Tech Enthusiast**
+<h3 align="center">Developer • Video Editor • Graphic Designer</h3>
 
-برنامه‌نویسی، ادیت و طراحی؛ ترکیبی از منطق و خلاقیت.
+<p align="center">
+  <strong>Creative Mind | Tech Enthusiast</strong>
+</p>
 
-[GitHub](https://github.com/mehdioorg)
+<p align="center">
+  برنامه‌نویسی، ادیت و طراحی؛ ترکیبی از منطق و خلاقیت.
+</p>
 
-</div>
+<p align="center">
+  <a href="https://github.com/mehdioorg">GitHub Profile</a>
+</p>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About Me | درباره من
 
-<h2 align="center">🛠️ Skills & Tools</h2>
+I'm Mahdi, a creative person interested in technology, programming, and visual arts.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,docker,figma,pr,ae&theme=dark" />
-</p>
-
-<h3 align="center">💻 Development & 🎬 Creative</h3>
-
-<p align="center">
-  Python • Git • GitHub • VS Code
-  <br/>
-  Video Editing • Graphic Design • Motion Design
-</p>
-
-
-I'm Mahdi, a creative person interested in technology, programming and visual arts.
+من به دنیای تکنولوژی، برنامه‌نویسی و هنرهای بصری علاقه‌مندم و همیشه در تلاش هستم مهارت‌های جدید یاد بگیرم و ایده‌هایم را به پروژه‌های واقعی تبدیل کنم.
 
 - 💻 Learning Python & Software Development
 - 🎬 Video Editing & Motion Design
@@ -42,49 +32,32 @@ I'm Mahdi, a creative person interested in technology, programming and visual ar
 - 🚀 Building creative projects
 - 🌱 Always learning something new
 
-<h2 align="center">📊 آمار گیت‌هاب من | My GitHub Stats</h2>
-
-<p align="center">
-  آمار فعالیت، مشارکت‌ها و پیشرفت من در برنامه‌نویسی
-  <br/>
-  My coding journey and GitHub activity
-</p>
-
-<div align="center">
-
-<img width="49%"
-src="https://github-readme-stats.vercel.app/api?username=mehdioorg&show_icons=true&theme=tokyonight&locale=fa&hide_border=true" />
-
-<img width="49%"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehdioorg&layout=compact&theme=tokyonight&locale=fa&hide_border=true" />
-
-<br/>
-
-<img width="70%"
-src="https://streak-stats.demolab.com/?user=mehdioorg&theme=tokyonight&hide_border=true" />
-
-</div>
-
 ---
 
-<h2 align="center">🌱 مسیر پیشرفت من | My Journey</h2>
+## 🛠️ Skills & Tools | مهارت‌ها و ابزارها
 
 <p align="center">
-  هر روز یک قدم به جلو؛ یادگیری، تمرین و ساخت پروژه‌های جدید.
-  <br/>
-  Learning, creating and improving every day.
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,docker,figma,pr,ae&theme=dark" />
 </p>
 
+<p align="center">
+  **Development:** Python • Git • GitHub • VS Code • Docker
+  <br />
+  **Creative:** Video Editing • Graphic Design • Motion Design
+</p>
+
+---
 
 ## 🚀 Featured Projects | پروژه‌های منتخب
 
 ### 🎧 RayehNava | رایحه نوا
 
-A Telegram-based platform for managing and publishing audiobooks and podcasts.
+**A Telegram platform for managing and publishing audiobooks and podcasts.**
 
-یک ربات تلگرام برای مدیریت و انتشار کتاب‌های صوتی و پادکست‌ها، با امکاناتی برای کاربران، مدیران و مالک ربات.
+رایحه نوا یک ربات تلگرام برای مدیریت و انتشار کتاب‌های صوتی و پادکست‌هاست که امکانات مختلفی برای کاربران، مدیران و مالک ربات فراهم می‌کند.
 
 **✨ Features | امکانات**
+
 - 📚 Audiobook library with book details and episodes
 - 🎙️ Podcast management and audio playback
 - ❤️ User profiles and favorites
@@ -103,16 +76,41 @@ A Telegram-based platform for managing and publishing audiobooks and podcasts.
 
 **📌 Status:** In Development | در حال توسعه
 
+---
 
-## 🛠️ Skills & Tools
+## 📊 GitHub Stats | آمار گیت‌هاب من
 
-| Development | Creative |
-|---|---|
-| Python | Video Editing |
-| Git | Graphic Design |
-| GitHub | Motion Design |
+<p align="center">
+  آمار فعالیت، مشارکت‌ها و پیشرفت من در برنامه‌نویسی
+  <br />
+  My coding journey and GitHub activity
+</p>
 
-## 🎯 My Philosophy
+<div align="center">
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mehdioorg&show_icons=true&theme=tokyonight&locale=fa&hide_border=true" />
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehdioorg&layout=compact&theme=tokyonight&locale=fa&hide_border=true" />
+
+  <br />
+
+  <img width="70%" src="https://streak-stats.demolab.com/?user=mehdioorg&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🌱 My Journey | مسیر پیشرفت من
+
+<p align="center">
+  هر روز یک قدم به جلو؛ یادگیری، تمرین و ساخت پروژه‌های جدید.
+  <br />
+  Learning, creating and improving every day.
+</p>
+
+---
+
+## 🎯 My Philosophy | دیدگاه من
 
 > Creativity is intelligence having fun.
 
@@ -122,6 +120,8 @@ A Telegram-based platform for managing and publishing audiobooks and podcasts.
 
 <div align="center">
 
-**Thanks for visiting my profile!**
+  **Thanks for visiting my profile!** 💙
+
+  ⭐ Feel free to explore my repositories.
 
 </div>
