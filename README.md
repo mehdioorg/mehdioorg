@@ -19,6 +19,21 @@
 
 ## 👨‍💻 About Me
 
+<h2 align="center">🛠️ Skills & Tools</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,docker,figma,pr,ae&theme=dark" />
+</p>
+
+<h3 align="center">💻 Development & 🎬 Creative</h3>
+
+<p align="center">
+  Python • Git • GitHub • VS Code
+  <br/>
+  Video Editing • Graphic Design • Motion Design
+</p>
+
+
 I'm Mahdi, a creative person interested in technology, programming and visual arts.
 
 - 💻 Learning Python & Software Development
