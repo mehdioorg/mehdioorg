@@ -3,8 +3,6 @@
   <img src="banner.png" width="100%" alt="Mahdi Banner" />
 </div>
 
-<h1 align="center">👋 Hi</h1>
-
 <h3 align="center">Developer • Video Editor • Graphic Designer</h3>
 
 <p align="center">
