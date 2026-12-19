@@ -21,6 +21,9 @@
 
 ---
 
+> Creativity is intelligence having fun.
+
+---
 ## 👨‍💻 About Me | درباره من
 
 I'm Mahdi, a creative person interested in technology, programming, and visual arts.
@@ -107,25 +110,6 @@ I'm Mahdi, a creative person interested in technology, programming, and visual a
 
 </div>
 
----
-
-## 🌱 My Journey | مسیر پیشرفت من
-
-<p align="center">
-  هر روز یک قدم به جلو؛ یادگیری، تمرین و ساخت پروژه‌های جدید.
-  <br>
-  Learning, creating and improving every day.
-</p>
-
----
-
-## 🎯 My Philosophy | دیدگاه من
-
-> Creativity is intelligence having fun.
-
-خلاقیت یعنی تبدیل ایده‌ها به واقعیت.
-
----
 ---
 
 ## 📬 Contact Me | راه‌های ارتباطی
