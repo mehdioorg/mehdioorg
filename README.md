@@ -1,8 +1,9 @@
- <div align="center">
+
+<div align="center">
   <img src="banner.png" width="100%" alt="Mahdi Banner" />
 </div>
 
-<h1 align="center">👋</h1>
+<h1 align="center">👋 Hi, I'm Mahdi</h1>
 
 <h3 align="center">Developer • Video Editor • Graphic Designer</h3>
 
@@ -20,9 +21,11 @@
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About Me | درباره من
 
 I'm Mahdi, a creative person interested in technology, programming, and visual arts.
+
+من به دنیای تکنولوژی، برنامه‌نویسی و هنرهای بصری علاقه‌مندم و همیشه در حال یادگیری و ساختن ایده‌های جدید هستم.
 
 - 💻 Learning Python & Software Development
 - 🎬 Video Editing & Motion Design
@@ -38,15 +41,13 @@ I'm Mahdi, a creative person interested in technology, programming, and visual a
   <img src="https://skillicons.dev/icons?i=python,git,github,vscode,docker,figma,pr,ae&theme=dark" />
 </p>
 
-
 <p align="center">
-  <strong>💻 Development:</strong>
+  <strong>💻 Development:</strong><br>
   Python • Git • GitHub • VS Code • Docker
-  <br />
-  <strong>🎨 Creative:</strong>
+  <br><br>
+  <strong>🎨 Creative:</strong><br>
   Video Editing • Graphic Design • Motion Design
 </p>
-
 
 ---
 
@@ -56,7 +57,7 @@ I'm Mahdi, a creative person interested in technology, programming, and visual a
 
 **A Telegram platform for managing and publishing audiobooks and podcasts.**
 
-رایحه نوا یک ربات تلگرام برای مدیریت و انتشار کتاب‌های صوتی و پادکست‌هاست که امکانات مختلفی برای کاربران، مدیران و مالک ربات فراهم می‌کند.
+رایحه نوا یک پلتفرم تلگرامی برای مدیریت و انتشار کتاب‌های صوتی و پادکست‌هاست که امکانات مختلفی برای کاربران، مدیران و مالک ربات فراهم می‌کند.
 
 **✨ Features | امکانات**
 
@@ -64,7 +65,7 @@ I'm Mahdi, a creative person interested in technology, programming, and visual a
 - 🎙️ Podcast management and audio playback
 - ❤️ User profiles and favorites
 - 🎵 Audio episode selection and playback
-- 🛠️ Admin panel for managing books and podcasts
+- 🛠️ Admin panel for managing books, podcasts, and episodes
 - 👑 Owner panel for user, admin, and bot management
 - 💾 SQLite database and backup infrastructure
 - 🔐 Access control and user management
@@ -76,7 +77,13 @@ I'm Mahdi, a creative person interested in technology, programming, and visual a
 ![Telegraf](https://img.shields.io/badge/Telegraf-26A5E4?style=flat-square&logo=telegram&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**📌 Status:** In Development | در حال توسعه
+<p>
+  <strong>📌 Status:</strong> In Development | در حال توسعه
+</p>
+
+<p>
+  🔗 <a href="https://github.com/mehdioorg/RayehNava">View Repository | مشاهده مخزن پروژه</a>
+</p>
 
 ---
 
@@ -84,7 +91,7 @@ I'm Mahdi, a creative person interested in technology, programming, and visual a
 
 <p align="center">
   آمار فعالیت، مشارکت‌ها و پیشرفت من در برنامه‌نویسی
-  <br />
+  <br>
   My coding journey and GitHub activity
 </p>
 
@@ -94,7 +101,7 @@ I'm Mahdi, a creative person interested in technology, programming, and visual a
 
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehdioorg&layout=compact&theme=tokyonight&locale=fa&hide_border=true" />
 
-  <br />
+  <br>
 
   <img width="70%" src="https://streak-stats.demolab.com/?user=mehdioorg&theme=tokyonight&hide_border=true" />
 
@@ -106,7 +113,7 @@ I'm Mahdi, a creative person interested in technology, programming, and visual a
 
 <p align="center">
   هر روز یک قدم به جلو؛ یادگیری، تمرین و ساخت پروژه‌های جدید.
-  <br />
+  <br>
   Learning, creating and improving every day.
 </p>
 
@@ -118,39 +125,12 @@ I'm Mahdi, a creative person interested in technology, programming, and visual a
 
 خلاقیت یعنی تبدیل ایده‌ها به واقعیت.
 
-
-## 🚀 Featured Project | پروژه شاخص
-
-### 🎧 RayehNava | رایحه نوا
-
-A Telegram platform for managing and publishing audiobooks and podcasts.
-
-یک پلتفرم تلگرامی برای مدیریت و انتشار کتاب‌های صوتی و پادکست‌ها.
-
-**Tech Stack:**
-- Node.js
-- JavaScript
-- Telegraf
-- SQLite
-- better-sqlite3
-
-**Features:**
-- 📚 Audiobook library management
-- 🎙️ Podcast management and publishing
-- ❤️ User profiles and favorites
-- 🛠️ Admin and Owner management panels
-- 💾 Database backup system
-
-🔗 [View Repository](https://github.com/mehdioorg/RayehNava)
-
-**Status:** In Development
-
 ---
 
 <div align="center">
 
-  **Thanks for visiting my profile!** 💙
+  **Thanks for visiting my GitHub profile!** 🚀
 
-  ⭐ Feel free to explore my repositories.
+  ممنون که از پروفایل من دیدن کردی.
 
 </div>
